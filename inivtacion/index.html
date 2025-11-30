@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Invitación a mi Graduación</title>
+<style>
+  body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  text-align: center;
+}
+
+  .container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.9); /* Transparencia suave */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+  img {
+    width: 100%;
+    border-radius: 15px;
+  }
+  h1 {
+    color: #333;
+  }
+  .btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+
+<button onclick="document.getElementById('musica').play()">
+  🔊 Activar música
+</button>
+
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg" />
+</audio>
+
+
+<div class="container">
+  <h1>🎓 MI FIESTA DE GRADUACIÓN 🎉</h1>
+  <img src="2.jpg" alt="Foto de graduación" />
+  <p>¡Te invito a celebrar conmigo este momento especial!</p>
+  <p><strong>Fecha:</strong> 20 de Diciembre 2025</p>
+  <p><strong>Hora:</strong> 19:00 pm</p>
+  <p><strong>Lugar:</strong></p>
+  <a class="btn" href="https://www.google.com/maps?q=-17.788470,-63.139478" target="_blank">Ver ubicación GPS</a>
+
+  <h3>Confirmar asistencia:</h3>
+  <a class="btn" href="https://forms.gle/ejemplo">Confirmar Asistencia</a>
+</div>
+
+</body>
+</html>
+
